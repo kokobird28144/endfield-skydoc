@@ -9,8 +9,12 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-5-automatic-all-item-production-2</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-5-automatic-maximum-gross-production</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-automatic-gross-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-automatic-maximum-gross-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-automatic-production-modified-layout</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-factory-preview-information</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-gross-production-video-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-gross-production-yinglung-history</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/1-7-maximum-gross-production-support</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/2-1-hello-world-ferrium-ore-at-a-fork-in-the-road</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/2-2-two-branches-bloom-switching-type-and-balancing-type-blocking</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/2-3-blocking-and-flowing-branches-you-control-me-i-control-you</loc></url>
@@ -43,6 +47,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/anomalous-rate-limiting-at-control-ports</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/appendix-common-priority-structures</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/applications-of-some-theories</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/array-placement-order</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/at-the-wake-of-spring-production-plans-and-blueprint-design</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/automatic-balancing-voiceover-script</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/automatic-production-balancing-explanation-script</loc></url>
@@ -65,6 +70,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/changelog/capture-2026-11-28T15-32-26-307Z-99fec0a3</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/changelog/capture-2026-12-05T17-39-31-233Z-c5f438af</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/changelog/capture-2026-12-10T12-47-33-712Z-839f5352</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/changelog/capture-2026-12-20T10-03-22-679Z-0daeb5da</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/changes-caused-by-going-offline</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/chubby-lung-factory-event-notes</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/coarse-grained-modeling-based-on-response-delay</loc></url>
@@ -90,11 +96,11 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/dreamscape-of-wind-and-snow-version</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/efficient-search-for-arbitrary-p-q-blocking-flows</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/ei-dagou-version</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/enkad-simulator-guide</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/equivalence-of-two-beatty-1-definitions</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/equivalence-relations-between-four-types-of-uniformity</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/error-propagation-in-serial-structures</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/establishing-a-customer-support-department</loc></url>
-  <url><loc>https://kokobird28144.github.io/endfield-skydoc/explaining-predicting-and-applying-the-4n-1s-stall</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/explanation-automatically-balanced-production-lines-and-adaptive-devices</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/factory-information-from-previews</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/factory-information-from-previews-2</loc></url>
@@ -114,10 +120,12 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/homecoming-version</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/how-endfield-displays-production-reports</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/how-terminal-stash-placement-order-affects-merge-priority</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/idealized-system-1-safe-petri-net</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/improving-the-xircon-module</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/input-output-merge-priority-theory</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/introduction-to-analyzing-endfield-logistics-bugs</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/introduction-to-flow-analysis</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/introduction-to-petri-nets</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/investigating-how-belt-pipe-replacement-is-determined</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/issues-with-publishing-results</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/jmys-website-development</loc></url>
@@ -138,6 +146,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/merge-priority</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/milp-method-madsun</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/mixed-packaging-of-basic-medicine-separator-core</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/mkatukvycnpbdidaawdl6j</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/modified-quantitative-calculator</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/multi-core-approach</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/multi-input-machine-control</loc></url>
@@ -160,6 +169,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/priority-changes-caused-by-pending-construction-groups</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/producing-xircon-effluent-in-a-single-reactor-crucible</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/production-control-and-frontier-research</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/production-line-discrete-event-simulation</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/proof-of-depot-edge-flow-rate-uniqueness-cipolla</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/proof-of-depot-edge-flow-uniqueness</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/proof-of-flow-rate-uniqueness-for-flow-limiters</loc></url>
@@ -198,7 +208,6 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/tencent-docs-defect-list</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/the-4-items-1s-stall-output-issue-when-switching-multi-input-recipes</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/the-great-task-board-migration</loc></url>
-  <url><loc>https://kokobird28144.github.io/endfield-skydoc/the-most-useless-thing-in-endfield</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/theoretical-lower-bound-for-perfect-uniformity</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/theory-of-perfectly-uniform-rational-output-devices</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/theory-of-the-actual-physical-laws</loc></url>
@@ -214,6 +223,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/x-a</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/xiragen-acridgen-in-series</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/yazhen-buckflower-release-machine</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/yinglung-pass-layout-fewer-facilities</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/yuanyuan-manor-assistant</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/yuanyuan-manor-gourmand-requirements-overview</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/</loc></url>
@@ -225,8 +235,12 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-5-automatic-all-item-production-2</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-5-automatic-maximum-gross-production</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-automatic-gross-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-automatic-maximum-gross-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-automatic-production-modified-layout</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-factory-preview-information</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-gross-production-video-production</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-gross-production-yinglung-history</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/1-7-maximum-gross-production-support</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/2-1-hello-world-ferrium-ore-at-a-fork-in-the-road</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/2-2-two-branches-bloom-switching-type-and-balancing-type-blocking</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/2-3-blocking-and-flowing-branches-you-control-me-i-control-you</loc></url>
@@ -259,6 +273,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/anomalous-rate-limiting-at-control-ports</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/appendix-common-priority-structures</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/applications-of-some-theories</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/array-placement-order</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/at-the-wake-of-spring-production-plans-and-blueprint-design</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/automatic-balancing-voiceover-script</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/automatic-production-balancing-explanation-script</loc></url>
@@ -281,6 +296,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/changelog/capture-2026-11-28T15-32-26-307Z-99fec0a3</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/changelog/capture-2026-12-05T17-39-31-233Z-c5f438af</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/changelog/capture-2026-12-10T12-47-33-712Z-839f5352</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/changelog/capture-2026-12-20T10-03-22-679Z-0daeb5da</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/changes-caused-by-going-offline</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/chubby-lung-factory-event-notes</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/coarse-grained-modeling-based-on-response-delay</loc></url>
@@ -306,11 +322,11 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/dreamscape-of-wind-and-snow-version</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/efficient-search-for-arbitrary-p-q-blocking-flows</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/ei-dagou-version</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/enkad-simulator-guide</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/equivalence-of-two-beatty-1-definitions</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/equivalence-relations-between-four-types-of-uniformity</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/error-propagation-in-serial-structures</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/establishing-a-customer-support-department</loc></url>
-  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/explaining-predicting-and-applying-the-4n-1s-stall</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/explanation-automatically-balanced-production-lines-and-adaptive-devices</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/factory-information-from-previews</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/factory-information-from-previews-2</loc></url>
@@ -330,10 +346,12 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/homecoming-version</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/how-endfield-displays-production-reports</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/how-terminal-stash-placement-order-affects-merge-priority</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/idealized-system-1-safe-petri-net</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/improving-the-xircon-module</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/input-output-merge-priority-theory</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/introduction-to-analyzing-endfield-logistics-bugs</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/introduction-to-flow-analysis</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/introduction-to-petri-nets</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/investigating-how-belt-pipe-replacement-is-determined</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/issues-with-publishing-results</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/jmys-website-development</loc></url>
@@ -354,6 +372,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/merge-priority</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/milp-method-madsun</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/mixed-packaging-of-basic-medicine-separator-core</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/mkatukvycnpbdidaawdl6j</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/modified-quantitative-calculator</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/multi-core-approach</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/multi-input-machine-control</loc></url>
@@ -376,6 +395,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/priority-changes-caused-by-pending-construction-groups</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/producing-xircon-effluent-in-a-single-reactor-crucible</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/production-control-and-frontier-research</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/production-line-discrete-event-simulation</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/proof-of-depot-edge-flow-rate-uniqueness-cipolla</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/proof-of-depot-edge-flow-uniqueness</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/proof-of-flow-rate-uniqueness-for-flow-limiters</loc></url>
@@ -414,7 +434,6 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/tencent-docs-defect-list</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/the-4-items-1s-stall-output-issue-when-switching-multi-input-recipes</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/the-great-task-board-migration</loc></url>
-  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/the-most-useless-thing-in-endfield</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/theoretical-lower-bound-for-perfect-uniformity</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/theory-of-perfectly-uniform-rational-output-devices</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/theory-of-the-actual-physical-laws</loc></url>
@@ -430,6 +449,7 @@
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/x-a</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/xiragen-acridgen-in-series</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/yazhen-buckflower-release-machine</loc></url>
+  <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/yinglung-pass-layout-fewer-facilities</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/yuanyuan-manor-assistant</loc></url>
   <url><loc>https://kokobird28144.github.io/endfield-skydoc/zh/yuanyuan-manor-gourmand-requirements-overview</loc></url>
 </urlset>
